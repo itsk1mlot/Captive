@@ -1,0 +1,17 @@
+name: Captive
+main: dev.itskimlot.captive.CaptivePlugin
+version: ${version}
+api-version: 1.21
+depend: [ ProtocolLib ]
+author: ITSK1MLOT
+commands:
+  captive:
+    description: Admin actions for Captive (reset/open).
+    usage: /captive <reset|open <slot>>
+    permission: captive.admin
+permissions:
+  captive.admin:
+    default: op
+libraries:
+  - 'org.jetbrains.kotlin:kotlin-stdlib:2.2.0'
+  - 'org.jetbrains.kotlinx:kotlinx-serialization-json:1.7.3'
